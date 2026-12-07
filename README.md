@@ -1,5 +1,6 @@
-## I'm Senor
+### Hi, I'm Senor
 
+Software Engineer
 
 ## My Email
 
